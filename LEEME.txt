@@ -1,0 +1,39 @@
+==========================================================================
+ PRACTICA CALIFICADA 2 - CINE (EMISION DE BOLETOS)
+ Proyectos BASE (incompletos). El alumno debe COMPLETAR lo que falta.
+==========================================================================
+
+CONTENIDO DEL PAQUETE
+---------------------
+  BoletoServer.zip     Servicio que publica los boletos (SparkJava, :4567)
+  Taquilla.zip         Consume BoletoServer y muestra los boletos (:8080)
+  Sender.zip           Publica mensajes a ActiveMQ (mensajeria)
+  PlantillaBoleto.html      Plantilla del boleto con campos personalizados
+  ConsultaCartelera.py      (COMPLETO) consulta una API externa de peliculas
+  EnviarBoletos.py          (BASE) envia boletos a ActiveMQ con Faker
+  requirements.txt          Dependencias de Python
+  rutas.txt                 Sites considerados sistemas externos (para el C4)
+
+QUE FALTA COMPLETAR (busque los comentarios // TODO y # TODO)
+-------------------------------------------------------------
+Pregunta 1 (entorno de ejecucion):
+  - BoletoServer: completar generaData(), los endpoints /boletos y /ticket,
+    y los reemplazos faltantes en Boleto.procesaDatos().
+  - Taquilla: completar los endpoints /panel y /panelhtml.
+  - Sender: completar el envio del TextMessage.
+  - pom.xml de BoletoServer y Taquilla: configurar el empaquetado para generar
+    un JAR EJECUTABLE (no viene configurado).
+  - Crear los archivos de Docker (Dockerfile + docker-compose) para levantar
+    el escenario Java.
+
+Pregunta 3 (generacion de datos):
+  - Agregar la dependencia Faker al pom de BoletoServer.
+  - Generar 100 boletos con clientes, butacas y codigos de boleto DISTINTOS.
+  - Completar EnviarBoletos.py con datos generados por Faker.
+
+IMPORTANTE
+----------
+  - PlantillaBoleto.html debe estar en el directorio desde donde se ejecuta
+    BoletoServer (se lee con ruta relativa).
+  - Levante SIEMPRE BoletoServer antes que Taquilla (Taquilla lo consume).
+==========================================================================

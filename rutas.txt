@@ -1,0 +1,3 @@
+# Sites considerados SISTEMAS EXTERNOS para el diagrama C4 (Pregunta 2)
+https://api.themoviedb.org/3/movie/now_playing
+tcp://localhost:61616
